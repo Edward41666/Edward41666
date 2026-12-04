@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá 👋, eu sou Edward
 
-<!--
-**Edward41666/Edward41666** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante, com interesse em **Android**, **Termux** e desenvolvimento de apps.
 
-Here are some ideas to get you started:
+## 📌 Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Tomato](https://github.com/Edward41666/Tomato) — app de anime
+- [website](https://github.com/Edward41666/website) — site do Mihon
+- [Meu-app](https://github.com/Edward41666/Meu-app)
+
+## 🧰 Ambiente
+
+- Android + Termux
+- Git / GitHub CLI
+
+## 📫 Onde me encontrar
+
+- GitHub: [@Edward41666](https://github.com/Edward41666)
